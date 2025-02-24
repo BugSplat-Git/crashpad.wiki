@@ -28,6 +28,8 @@ ninja -C out/arm64-v8a
 9. Copy `libclient.a`, `libcommon.a`, `libbase.a`, `libutil.a`, `libcrashpad_handler.so`, `libcurl.so` and all Include files to [bugsplat-android](https://github.com/BugSplat-Git/bugsplat-android)
 
 
+### LLM Chats
+
 [how-to-build-crashpad-android-1.pdf](https://github.com/user-attachments/files/18900114/how-to-build-crashpad-android-1.pdf)
 
 [how-to-build-crashpad-android-2.pdf](https://github.com/user-attachments/files/18900113/how-to-build-crashpad-android-2.pdf)
