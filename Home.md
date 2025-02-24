@@ -11,7 +11,7 @@ gn gen out/arm64-v8a --args='target_os="android" target_cpu="arm64" android_ndk_
 ```
 
 4. Find copies of libcurl.so for each supported Android ABI (TODO BG link)
-5. Copy `libclient.a`, `libcommon.a`, `libbase.a`, `libutil.a` and all Include files to [bugsplat-android](https://github.com/BugSplat-Git/bugsplat-android)
+5. Copy `libclient.a`, `libcommon.a`, `libbase.a`, `libutil.a`, `libcrashpad_handler.so`, `libcurl.so` and all Include files to [bugsplat-android](https://github.com/BugSplat-Git/bugsplat-android)
 
 
 [how-to-build-crashpad-android-1.pdf](https://github.com/user-attachments/files/18900114/how-to-build-crashpad-android-1.pdf)
