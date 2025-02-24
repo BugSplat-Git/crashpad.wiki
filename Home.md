@@ -23,6 +23,12 @@ ninja -C out/arm64-v8a
 ```
 
 6. In the specified folder, fix the error by copying `llvm-ar` to `arm-linux-androideabi-ar` (or whatever the missing file name is)
+
+```sh
+cd /Users/bobby/Library/Android/sdk/ndk/27.2.12479018/toolchains/llvm/prebuilt/darwin-x86_64/bin 
+cp llvm-ar arm-linux-androideabi-ar
+```
+
 7. Re-run the build
 8. Find copies of libcurl.so for each supported Android ABI (TODO BG link)
 9. Copy `libclient.a`, `libcommon.a`, `libbase.a`, `libutil.a`, `libcrashpad_handler.so`, `libcurl.so` and all Include files to [bugsplat-android](https://github.com/BugSplat-Git/bugsplat-android)
