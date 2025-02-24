@@ -10,8 +10,22 @@ Welcome to the crashpad wiki!
 gn gen out/arm64-v8a --args='target_os="android" target_cpu="arm64" android_ndk_root="[Path to Android SDK]/ndk/27.2.12479018" android_api_level=21 extra_cflags="-I/opt/homebrew/Cellar/curl/8.12.1/include" extra_ldflags="-static-libstdc++" crashpad_http_transport_impl="libcurl"'
 ```
 
-4. Find copies of libcurl.so for each supported Android ABI (TODO BG link)
-5. Copy `libclient.a`, `libcommon.a`, `libbase.a`, `libutil.a`, `libcrashpad_handler.so`, `libcurl.so` and all Include files to [bugsplat-android](https://github.com/BugSplat-Git/bugsplat-android)
+4. Run the build
+
+```sh
+ninja -C out/arm64-v8a
+```
+
+5. You'll see a build error. 
+
+```
+/bin/sh: /Users/bobby/Library/Android/sdk/ndk/27.2.12479018/toolchains/llvm/prebuilt/darwin-x86_64/bin/arm-linux-androideabi-ar: No such file or directory
+```
+
+6. In the specified folder, fix the error by copying `llvm-ar` to `arm-linux-androideabi-ar` (or whatever the missing file name is)
+7. Re-run the build
+8. Find copies of libcurl.so for each supported Android ABI (TODO BG link)
+9. Copy `libclient.a`, `libcommon.a`, `libbase.a`, `libutil.a`, `libcrashpad_handler.so`, `libcurl.so` and all Include files to [bugsplat-android](https://github.com/BugSplat-Git/bugsplat-android)
 
 
 [how-to-build-crashpad-android-1.pdf](https://github.com/user-attachments/files/18900114/how-to-build-crashpad-android-1.pdf)
